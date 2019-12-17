@@ -10,11 +10,19 @@ There is still more to come for Source Serif. Additional weights, Italic cuts, a
 # Menu Names And Style Linking
 In many Windows® applications, instead of every font appearing on the menu, fonts are grouped into style-linked sets, and only the name of the base style font for a set is shown in the menu. The italic and the bold weight fonts of the set (if any) are not shown in the font menu, but can still be accessed by selecting the base style font, and then using the italic and bold style buttons. In this family, such programs will show only the following base style font names in the menu:
 * Source Serif Pro
-* (Source Serif Pro + Bold style option = Source Serif Bold)
 * Source Serif Pro Black
 * Source Serif Pro ExtraLight
 * Source Serif Pro Light
 * Source Serif Pro Semibold
+
+Menu Name + Style Option = select this font
+* Source Serif Pro + Italic = Source Serif Pro Italic
+* Source Serif Pro + Bold = Source Serif Pro Bold
+* Source Serif Pro + Bold Italic = Source Serif Pro Bold Italic
+* Source Serif Pro Black + Italic = Source Serif Pro Black Italic
+* Source Serif Pro ExtraLight + Italic = Source Serif Pro ExtraLight Italic
+* Source Serif Pro Light + Italic = Source Serif Pro Light Italic
+* Source Serif Pro Semibold + Italic + Source Serif Pro Semibold Italic
 
 On the Mac OS operating system, although each font appears as a separate entry on the font menu, users may also select fonts by means of style links. Selecting a base style font and then using the style links (as described above for Windows applications) enhances cross-platform document compatibility with many applications, such as Microsoft Word, although it is unnecessary with more sophisticated Adobe applications such as recent versions of Illustrator, Photoshop or InDesign software.
 
