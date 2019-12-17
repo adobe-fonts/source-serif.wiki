@@ -20,5 +20,8 @@ On the Mac OS operating system, although each font appears as a separate entry o
 
 One should not, however, select a base font which has no style-linked variant, and then use the bold or italic styling button. Doing so will either have no effect, or result in programmatic bolding or slanting of the base font, which will usually produce inferior screen and print results.
 
+# Known issues
 Some glyphs in the font cannot be accessed unless you are using an OpenType compatible application.
+
+#Customer support
 If you require technical assistance, please email us at [type-questions@adobe.com](mailto:type-questions@adobe.com). Font specific resources can also be found on the [Adobe Type user-to-user forums](https://community.adobe.com/t5/type-typography/bd-p/type-and-typography).
