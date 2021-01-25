@@ -44,7 +44,7 @@ One should not, however, select a base font which has no style-linked variant, a
 
 - Some glyphs in the font cannot be accessed unless you are using an OpenType compatible application.
 
-- CFF2 variable fonts require a recent operating system, such as macOS >= Version 10.15, or Windows 10 >= Version 1709. 
+- CFF2 variable fonts require a recent operating system, such as macOS >= Version 10.15, or Windows 10 >= Version 1909. 
 
 # Customer Support
 
