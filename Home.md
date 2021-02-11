@@ -1,1 +1,1 @@
-Welcome to the source-serif-pro wiki!
+Welcome to the Source Serif wiki!
